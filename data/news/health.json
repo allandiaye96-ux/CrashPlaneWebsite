@@ -1,5 +1,5 @@
 {
-  "run": "2026-11-28T19:10:37Z",
+  "run": "2026-11-28T19:20:40Z",
   "stats": {
     "fetched": 579,
     "new": 122,
@@ -75,7 +75,7 @@
     },
     "Airbus – Communiqués": {
       "ok": false,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 2"
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     "Boeing – Communiqués": {
       "ok": true,
