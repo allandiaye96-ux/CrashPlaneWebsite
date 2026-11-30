@@ -1,8 +1,8 @@
 {
-  "run": "2026-11-30T20:30:58Z",
+  "run": "2026-11-30T20:40:38Z",
   "stats": {
-    "fetched": 669,
-    "new": 231,
+    "fetched": 569,
+    "new": 132,
     "written": 0,
     "held": 0,
     "errors": 0
@@ -74,8 +74,8 @@
       "items": 24
     },
     "Airbus – Communiqués": {
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     "Boeing – Communiqués": {
       "ok": true,
