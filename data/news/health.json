@@ -1,8 +1,8 @@
 {
-  "run": "2026-11-30T21:01:04Z",
+  "run": "2026-11-30T21:10:42Z",
   "stats": {
-    "fetched": 670,
-    "new": 233,
+    "fetched": 661,
+    "new": 228,
     "written": 0,
     "held": 0,
     "errors": 0
@@ -46,8 +46,8 @@
       "items": 15
     },
     "AviTrader": {
-      "ok": true,
-      "items": 10
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     "The Local France – Aviation": {
       "ok": true,
@@ -71,7 +71,7 @@
     },
     "The War Zone": {
       "ok": true,
-      "items": 25
+      "items": 26
     },
     "Airbus – Communiqués": {
       "ok": true,
