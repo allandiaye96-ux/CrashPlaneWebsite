@@ -1,7 +1,7 @@
 {
-  "run": "2026-11-30T01:40:42Z",
+  "run": "2026-11-30T01:50:35Z",
   "stats": {
-    "fetched": 567,
+    "fetched": 577,
     "new": 70,
     "written": 0,
     "held": 0,
@@ -46,8 +46,8 @@
       "items": 15
     },
     "AviTrader": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 10
     },
     "The Local France – Aviation": {
       "ok": true,
