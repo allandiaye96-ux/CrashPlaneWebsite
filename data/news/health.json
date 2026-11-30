@@ -1,8 +1,8 @@
 {
-  "run": "2026-11-30T20:50:37Z",
+  "run": "2026-11-30T21:01:04Z",
   "stats": {
-    "fetched": 569,
-    "new": 132,
+    "fetched": 670,
+    "new": 233,
     "written": 0,
     "held": 0,
     "errors": 0
@@ -71,11 +71,11 @@
     },
     "The War Zone": {
       "ok": true,
-      "items": 24
+      "items": 25
     },
     "Airbus – Communiqués": {
-      "ok": false,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 100
     },
     "Boeing – Communiqués": {
       "ok": true,
