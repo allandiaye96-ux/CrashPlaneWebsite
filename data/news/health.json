@@ -1,7 +1,7 @@
 {
-  "run": "2026-11-30T23:20:36Z",
+  "run": "2026-11-30T23:30:49Z",
   "stats": {
-    "fetched": 570,
+    "fetched": 569,
     "new": 139,
     "written": 0,
     "held": 0,
@@ -71,7 +71,7 @@
     },
     "The War Zone": {
       "ok": true,
-      "items": 25
+      "items": 24
     },
     "Airbus – Communiqués": {
       "ok": false,
