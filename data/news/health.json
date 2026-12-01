@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-01T01:10:38Z",
+  "run": "2026-12-01T01:20:38Z",
   "stats": {
-    "fetched": 569,
-    "new": 140,
+    "fetched": 570,
+    "new": 141,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cha7dLsUcMAFc4MQ6dmrz\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cha8PfeJoMjXjgA77HacY\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -72,7 +72,7 @@
     },
     "The War Zone": {
       "ok": true,
-      "items": 24
+      "items": 25
     },
     "Airbus – Communiqués": {
       "ok": false,
