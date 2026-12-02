@@ -1,18 +1,18 @@
 {
-  "run": "2026-12-02T16:40:39Z",
+  "run": "2026-12-02T16:50:39Z",
   "stats": {
-    "fetched": 574,
+    "fetched": 525,
     "new": 206,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdEMY5JQLSzG9JrJMaNr\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdF7bQCt2JiVRU5vrEYR\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
     "AAIB (Royaume-Uni) – Rapports": {
       "ok": true,
-      "items": 50
+      "items": 1
     },
     "EASA – Communiqués": {
       "ok": true,
