@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-02T17:30:54Z",
+  "run": "2026-12-02T17:40:38Z",
   "stats": {
-    "fetched": 574,
-    "new": 206,
+    "fetched": 664,
+    "new": 300,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdJBc5qkvopXj5TVVKRQ\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdJxMJ6cnk5jgsSSKQEz\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -39,8 +39,8 @@
       "items": 15
     },
     "Australian Aviation": {
-      "ok": true,
-      "items": 10
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out"
     },
     "The Aviationist": {
       "ok": true,
@@ -75,8 +75,8 @@
       "items": 29
     },
     "Airbus – Communiqués": {
-      "ok": false,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 100
     },
     "Boeing – Communiqués": {
       "ok": true,
