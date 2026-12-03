@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-03T01:40:36Z",
+  "run": "2026-12-03T01:50:37Z",
   "stats": {
     "fetched": 577,
     "new": 207,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdwXXpV5TJ125gWNYdtz\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChdxHmkrYvAZuvVCwgGCf\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
