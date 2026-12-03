@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-03T16:01:14Z",
+  "run": "2026-12-03T16:10:48Z",
   "stats": {
-    "fetched": 568,
-    "new": 190,
+    "fetched": 478,
+    "new": 199,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chf5A5Q5x8irVv9cYkBnD\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chf5vuNM8sKMhzHDvM2qN\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -15,12 +15,12 @@
       "items": 50
     },
     "EASA – Communiqués": {
-      "ok": true,
-      "items": 50
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out"
     },
     "EASA – Actualités": {
-      "ok": true,
-      "items": 50
+      "ok": false,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "Simple Flying": {
       "ok": true,
@@ -47,8 +47,8 @@
       "items": 15
     },
     "AviTrader": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 10
     },
     "The Local France – Aviation": {
       "ok": true,
