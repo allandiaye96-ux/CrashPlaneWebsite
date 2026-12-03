@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-03T23:01:08Z",
+  "run": "2026-12-03T23:10:38Z",
   "stats": {
-    "fetched": 681,
-    "new": 313,
+    "fetched": 580,
+    "new": 213,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfdB4x4SmCPg2zSy6Dx2\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChfduEaAXACswtHHD3h9X\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -72,11 +72,11 @@
     },
     "The War Zone": {
       "ok": true,
-      "items": 36
+      "items": 35
     },
     "Airbus – Communiqués": {
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     "Boeing – Communiqués": {
       "ok": true,
