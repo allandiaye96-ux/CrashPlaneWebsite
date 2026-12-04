@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-04T17:40:40Z",
+  "run": "2026-12-04T17:50:45Z",
   "stats": {
-    "fetched": 584,
-    "new": 200,
+    "fetched": 674,
+    "new": 289,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chh6YdtwQL7ViwHmyitog\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chh7KCDrBZtYvkHhCfiWZ\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -47,8 +47,8 @@
       "items": 15
     },
     "AviTrader": {
-      "ok": true,
-      "items": 10
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     "The Local France – Aviation": {
       "ok": true,
@@ -75,8 +75,8 @@
       "items": 39
     },
     "Airbus – Communiqués": {
-      "ok": false,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 100
     },
     "Boeing – Communiqués": {
       "ok": true,
