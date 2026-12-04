@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-04T04:20:32Z",
+  "run": "2026-12-04T04:30:50Z",
   "stats": {
     "fetched": 582,
     "new": 211,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chg3Xhsv8cTSx3kVadpt7\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chg4KM9n1A7zm7zxfWfrF\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -76,7 +76,7 @@
     },
     "Airbus – Communiqués": {
       "ok": false,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     "Boeing – Communiqués": {
       "ok": true,
