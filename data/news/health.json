@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-04T12:50:37Z",
+  "run": "2026-12-04T13:01:05Z",
   "stats": {
-    "fetched": 567,
-    "new": 200,
+    "fetched": 582,
+    "new": 204,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChgiRzHmRTP8zTfKpUNy6\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChgjE8QCpPJmC1G1kPEa5\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -43,8 +43,8 @@
       "items": 10
     },
     "The Aviationist": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 15
     },
     "AviTrader": {
       "ok": true,
