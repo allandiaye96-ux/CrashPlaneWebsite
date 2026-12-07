@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-07T06:30:49Z",
+  "run": "2026-12-07T06:40:34Z",
   "stats": {
-    "fetched": 680,
-    "new": 172,
+    "fetched": 480,
+    "new": 72,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChmttwgwnYkvVe9thLA2j\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChmudtgJyczf7vfj3FeTr\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -15,12 +15,12 @@
       "items": 50
     },
     "EASA – Communiqués": {
-      "ok": true,
-      "items": 50
+      "ok": false,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "EASA – Actualités": {
-      "ok": true,
-      "items": 50
+      "ok": false,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     },
     "Simple Flying": {
       "ok": true,
@@ -75,8 +75,8 @@
       "items": 35
     },
     "Airbus – Communiqués": {
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     "Boeing – Communiqués": {
       "ok": true,
