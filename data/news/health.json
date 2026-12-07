@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-07T06:40:34Z",
+  "run": "2026-12-07T06:50:35Z",
   "stats": {
-    "fetched": 480,
+    "fetched": 580,
     "new": 72,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChmudtgJyczf7vfj3FeTr\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChmvQEcMWdJUdnmbYDH5t\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -15,12 +15,12 @@
       "items": 50
     },
     "EASA – Communiqués": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "items": 50
     },
     "EASA – Actualités": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 503: Service Unavailable"
+      "ok": true,
+      "items": 50
     },
     "Simple Flying": {
       "ok": true,
