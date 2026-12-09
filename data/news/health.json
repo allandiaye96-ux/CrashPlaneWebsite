@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-09T07:01:01Z",
+  "run": "2026-12-09T07:10:38Z",
   "stats": {
-    "fetched": 636,
-    "new": 295,
+    "fetched": 686,
+    "new": 294,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChqiqJpQzuQg8FbFRRUo4\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChqjYg4VaiPsH1eG3G5pF\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -15,8 +15,8 @@
       "items": 50
     },
     "EASA – Communiqués": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 502: Bad Gateway"
+      "ok": true,
+      "items": 50
     },
     "EASA – Actualités": {
       "ok": true,
