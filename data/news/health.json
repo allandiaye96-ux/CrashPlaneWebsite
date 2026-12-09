@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-09T11:30:53Z",
+  "run": "2026-12-09T11:40:45Z",
   "stats": {
-    "fetched": 486,
-    "new": 168,
+    "fetched": 476,
+    "new": 158,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chr5PgJDhmAaXC5MtZU1h\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chr697KZDiELwnjiDMo6N\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -47,8 +47,8 @@
       "items": 15
     },
     "AviTrader": {
-      "ok": true,
-      "items": 10
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     "The Local France – Aviation": {
       "ok": true,
