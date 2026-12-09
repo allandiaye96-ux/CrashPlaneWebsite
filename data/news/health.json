@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-09T17:01:10Z",
+  "run": "2026-12-09T17:10:40Z",
   "stats": {
-    "fetched": 667,
-    "new": 276,
+    "fetched": 688,
+    "new": 288,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChrWbtonKMxryaSybWj6g\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChrXJeLXvrgGJtpcBFvni\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -72,7 +72,7 @@
     },
     "The War Zone": {
       "ok": true,
-      "items": 42
+      "items": 43
     },
     "Airbus – Communiqués": {
       "ok": true,
@@ -95,8 +95,8 @@
       "items": 100
     },
     "Le Journal de l'Aviation": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 522: <none>"
+      "ok": true,
+      "items": 20
     }
   },
   "dossiers": []
