@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-09T18:20:49Z",
+  "run": "2026-12-09T18:30:54Z",
   "stats": {
-    "fetched": 589,
-    "new": 263,
+    "fetched": 689,
+    "new": 286,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChrcezdotYWrE3ju5CAth\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChrdRHLd8apxhW5NYHee5\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -91,8 +91,8 @@
       "items": 50
     },
     "Air Journal": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 500: Internal Server Error"
+      "ok": true,
+      "items": 100
     },
     "Le Journal de l'Aviation": {
       "ok": true,
