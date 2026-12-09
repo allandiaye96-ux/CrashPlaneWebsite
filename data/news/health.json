@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-09T16:50:36Z",
+  "run": "2026-12-09T17:01:10Z",
   "stats": {
-    "fetched": 587,
-    "new": 187,
+    "fetched": 667,
+    "new": 276,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChrVmnKWybaSdVgM2xuj8\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChrWbtonKMxryaSybWj6g\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -75,8 +75,8 @@
       "items": 42
     },
     "Airbus – Communiqués": {
-      "ok": false,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 100
     },
     "Boeing – Communiqués": {
       "ok": true,
@@ -95,8 +95,8 @@
       "items": 100
     },
     "Le Journal de l'Aviation": {
-      "ok": true,
-      "items": 20
+      "ok": false,
+      "error": "HTTPError: HTTP Error 522: <none>"
     }
   },
   "dossiers": []
