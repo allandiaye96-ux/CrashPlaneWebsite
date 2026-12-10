@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-10T09:01:03Z",
+  "run": "2026-12-10T09:10:33Z",
   "stats": {
-    "fetched": 635,
-    "new": 279,
+    "fetched": 591,
+    "new": 192,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chsmn3tG3M3BKpwgXgGDP\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChsnVpG9KMy9ybH2ig4R9\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -31,8 +31,8 @@
       "items": 100
     },
     "Leeham News": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 523: <none>"
+      "ok": true,
+      "items": 10
     },
     "Aero-News Network": {
       "ok": true,
@@ -71,12 +71,12 @@
       "items": 10
     },
     "The War Zone": {
-      "ok": false,
-      "error": "URLError: <urlopen error [Errno 104] Connection reset by peer>"
+      "ok": true,
+      "items": 46
     },
     "Airbus – Communiqués": {
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     "Boeing – Communiqués": {
       "ok": true,
