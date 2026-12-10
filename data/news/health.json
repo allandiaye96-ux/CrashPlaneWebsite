@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-10T20:30:55Z",
+  "run": "2026-12-10T20:40:38Z",
   "stats": {
-    "fetched": 693,
-    "new": 304,
+    "fetched": 593,
+    "new": 204,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtgPN6vCAXvYxuPsPFej\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chth886zbXvPPL2jFc2NG\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -51,12 +51,12 @@
       "items": 10
     },
     "The Local France – Aviation": {
-      "ok": true,
-      "items": 0
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     "The Local France – Accidents": {
-      "ok": true,
-      "items": 0
+      "ok": false,
+      "error": "HTTPError: HTTP Error 403: Forbidden"
     },
     "The Air Current": {
       "ok": true,
@@ -75,8 +75,8 @@
       "items": 48
     },
     "Airbus – Communiqués": {
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     "Boeing – Communiqués": {
       "ok": true,
