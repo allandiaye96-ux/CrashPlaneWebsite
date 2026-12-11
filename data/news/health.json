@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-11T21:01:01Z",
+  "run": "2026-12-11T21:10:38Z",
   "stats": {
-    "fetched": 692,
-    "new": 307,
+    "fetched": 592,
+    "new": 281,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvcVJsuCitgPMj4uMsVx\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChvdF84WAUgBuBcNWfN5H\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -27,8 +27,8 @@
       "items": 10
     },
     "AeroTime": {
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "error": "TimeoutError: The read operation timed out"
     },
     "Leeham News": {
       "ok": true,
