@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-15T03:20:45Z",
+  "run": "2026-12-15T03:30:53Z",
   "stats": {
-    "fetched": 663,
-    "new": 235,
+    "fetched": 678,
+    "new": 250,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci2nsGaHyTKHw2nbwFJTq\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci2oeUWPeg8h7g2iChGbx\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -35,8 +35,8 @@
       "items": 10
     },
     "Aero-News Network": {
-      "ok": false,
-      "error": "RemoteDisconnected: Remote end closed connection without response"
+      "ok": true,
+      "items": 15
     },
     "Australian Aviation": {
       "ok": true,
