@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-15T04:20:46Z",
+  "run": "2026-12-15T04:30:48Z",
   "stats": {
-    "fetched": 563,
-    "new": 135,
+    "fetched": 578,
+    "new": 153,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci2sSqUqcA5wBPwuak4Ft\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci2tD99wdEMzbJ2PRW899\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -35,8 +35,8 @@
       "items": 10
     },
     "Aero-News Network": {
-      "ok": false,
-      "error": "RemoteDisconnected: Remote end closed connection without response"
+      "ok": true,
+      "items": 15
     },
     "Australian Aviation": {
       "ok": true,
@@ -51,8 +51,8 @@
       "items": 10
     },
     "The Local France – Aviation": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 0
     },
     "The Local France – Accidents": {
       "ok": true,
