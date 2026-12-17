@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-17T10:30:48Z",
+  "run": "2026-12-17T10:40:33Z",
   "stats": {
-    "fetched": 573,
-    "new": 189,
+    "fetched": 583,
+    "new": 199,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci79HWSErAQtHeNgH3zQB\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci7A2UYqCNYZV67X6wbiC\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -47,8 +47,8 @@
       "items": 15
     },
     "AviTrader": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 508: Loop Detected"
+      "ok": true,
+      "items": 10
     },
     "The Local France – Aviation": {
       "ok": true,
