@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-18T09:20:50Z",
+  "run": "2026-12-18T09:30:47Z",
   "stats": {
     "fetched": 582,
     "new": 210,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8wkoN64oW4h2MdjWNaU\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Ci8xWvYA8d6PyLko7vbtm\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -51,12 +51,12 @@
       "items": 10
     },
     "The Local France – Aviation": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 0
     },
     "The Local France – Accidents": {
-      "ok": false,
-      "error": "HTTPError: HTTP Error 403: Forbidden"
+      "ok": true,
+      "items": 0
     },
     "The Air Current": {
       "ok": true,
