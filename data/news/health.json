@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-26T02:50:38Z",
+  "run": "2026-12-26T03:01:05Z",
   "stats": {
-    "fetched": 574,
-    "new": 80,
+    "fetched": 559,
+    "new": 65,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPaUCiQzySMK5voCrK5k\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiPbHxu3x2NP9J4iCFFDD\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -35,8 +35,8 @@
       "items": 10
     },
     "Aero-News Network": {
-      "ok": true,
-      "items": 15
+      "ok": false,
+      "error": "HTTPError: HTTP Error 522: "
     },
     "Australian Aviation": {
       "ok": true,
