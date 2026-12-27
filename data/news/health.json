@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-27T14:50:38Z",
+  "run": "2026-12-27T15:01:05Z",
   "stats": {
-    "fetched": 674,
+    "fetched": 654,
     "new": 167,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSRBXKqDfJRUbqCxVD9z\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiSRyteX3QcRcjrwSwTbM\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -95,8 +95,8 @@
       "items": 100
     },
     "Le Journal de l'Aviation": {
-      "ok": true,
-      "items": 20
+      "ok": false,
+      "error": "HTTPError: HTTP Error 503: Service Unavailable"
     }
   },
   "dossiers": []
