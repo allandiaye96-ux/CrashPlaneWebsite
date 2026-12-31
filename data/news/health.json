@@ -1,12 +1,12 @@
 {
-  "run": "2026-12-31T07:30:52Z",
+  "run": "2026-12-31T07:40:39Z",
   "stats": {
-    "fetched": 666,
-    "new": 227,
+    "fetched": 656,
+    "new": 217,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZQtNAEMHuUKuA6dJUwS\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CiZRdYneB5Rfme9xYcyBn\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -23,8 +23,8 @@
       "items": 50
     },
     "Simple Flying": {
-      "ok": true,
-      "items": 10
+      "ok": false,
+      "error": "RemoteDisconnected: Remote end closed connection without response"
     },
     "AeroTime": {
       "ok": true,
