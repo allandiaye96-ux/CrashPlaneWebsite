@@ -1,12 +1,12 @@
 {
-  "run": "2027-01-01T17:10:34Z",
+  "run": "2027-01-01T17:20:49Z",
   "stats": {
-    "fetched": 565,
-    "new": 76,
+    "fetched": 650,
+    "new": 161,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cic4uBaTYAiWkV1Z5husJ\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Cic5hxYCE9jNiGtgxdXVJ\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -35,8 +35,8 @@
       "items": 10
     },
     "Aero-News Network": {
-      "ok": true,
-      "items": 15
+      "ok": false,
+      "error": "HTTPError: HTTP Error 522: "
     },
     "Australian Aviation": {
       "ok": true,
@@ -75,8 +75,8 @@
       "items": 20
     },
     "Airbus – Communiqués": {
-      "ok": false,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 100
     },
     "Boeing – Communiqués": {
       "ok": true,
