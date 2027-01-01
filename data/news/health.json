@@ -1,12 +1,12 @@
 {
-  "run": "2027-01-01T20:00:57Z",
+  "run": "2027-01-01T20:10:54Z",
   "stats": {
-    "fetched": 665,
-    "new": 172,
+    "fetched": 565,
+    "new": 72,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicHtqVEmL816FjV66QG3\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CicJejEB2YRGjb7VGRE7y\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -75,8 +75,8 @@
       "items": 20
     },
     "Airbus – Communiqués": {
-      "ok": true,
-      "items": 100
+      "ok": false,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
     },
     "Boeing – Communiqués": {
       "ok": true,
