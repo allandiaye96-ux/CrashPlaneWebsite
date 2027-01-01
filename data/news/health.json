@@ -1,12 +1,12 @@
 {
-  "run": "2027-01-01T08:50:33Z",
+  "run": "2027-01-01T09:00:59Z",
   "stats": {
-    "fetched": 465,
-    "new": 85,
+    "fetched": 665,
+    "new": 192,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibQoB9KZ81gZRMwvv8Bc\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CibRa4PXLd8yrnpULHjat\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -27,8 +27,8 @@
       "items": 10
     },
     "AeroTime": {
-      "ok": false,
-      "error": "TimeoutError: The read operation timed out"
+      "ok": true,
+      "items": 100
     },
     "Leeham News": {
       "ok": true,
@@ -75,8 +75,8 @@
       "items": 20
     },
     "Airbus – Communiqués": {
-      "ok": false,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 100
     },
     "Boeing – Communiqués": {
       "ok": true,
