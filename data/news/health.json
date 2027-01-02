@@ -1,12 +1,12 @@
 {
-  "run": "2027-01-02T17:00:58Z",
+  "run": "2027-01-02T17:10:33Z",
   "stats": {
-    "fetched": 644,
-    "new": 164,
+    "fetched": 664,
+    "new": 179,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidwyRPxie8yGXcDFX1BA\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidxhzBr4D4o2KMzjNCWw\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -83,8 +83,8 @@
       "items": 5
     },
     "aero.de": {
-      "ok": false,
-      "error": "ParseError: no element found: line 13, column 46"
+      "ok": true,
+      "items": 20
     },
     "airliners.de": {
       "ok": true,
