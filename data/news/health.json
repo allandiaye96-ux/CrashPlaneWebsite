@@ -1,12 +1,12 @@
 {
-  "run": "2027-01-02T16:50:34Z",
+  "run": "2027-01-02T17:00:58Z",
   "stats": {
-    "fetched": 564,
-    "new": 77,
+    "fetched": 644,
+    "new": 164,
     "written": 0,
     "held": 0,
     "errors": 1,
-    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidwBiDy5Dfwgpm6Vw5u1\"}'"
+    "last_error": "RuntimeError: API 401: b'{\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011CidwyRPxie8yGXcDFX1BA\"}'"
   },
   "spend_month_usd": 0.0,
   "feeds": {
@@ -75,16 +75,16 @@
       "items": 19
     },
     "Airbus – Communiqués": {
-      "ok": false,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 0"
+      "ok": true,
+      "items": 100
     },
     "Boeing – Communiqués": {
       "ok": true,
       "items": 5
     },
     "aero.de": {
-      "ok": true,
-      "items": 20
+      "ok": false,
+      "error": "ParseError: no element found: line 13, column 46"
     },
     "airliners.de": {
       "ok": true,
